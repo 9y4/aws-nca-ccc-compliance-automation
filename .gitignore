@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+
+# Credentials and secrets
+.aws/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials
+secrets/
+
+# Private security evidence
+evidence/raw/
+reports/generated/
+*.log
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfplan
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+
+# Pending publication review
+/docs/references/*.pdf
+/docs/screenshots/*.png
