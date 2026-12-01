@@ -1,0 +1,17 @@
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Effect": "Allow",
+            "Action": [
+                "ec2:DescribeSecurityGroups",
+                "ec2:DescribeVpcs",
+                "ec2:DescribeFlowLogs",
+                "s3:GetAccountPublicAccessBlock",
+                "cloudtrail:DescribeTrails",
+                "cloudtrail:GetTrailStatus"
+            ],
+            "Resource": "*"
+        }
+    ]
+}

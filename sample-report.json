@@ -1,0 +1,38 @@
+{
+  "region": "eu-north-1",
+  "timestamp": "2026-12-01T19:07:49.504607+00:00",
+  "summary": {
+    "PASS": 1,
+    "FAIL": 3
+  },
+  "findings": [
+    {
+      "check": "Public Management Ports",
+      "control": "ECC 2.5.3.5",
+      "status": "PASS",
+      "details": "No public TCP SSH/RDP rules found"
+    },
+    {
+      "check": "VPC Flow Logs",
+      "control": "ECC 2.12.3.1 / CCC 2-11-T-1-1",
+      "status": "FAIL",
+      "details": {
+        "vpcs_without_active_all_traffic_logs": [
+          "vpc-REDACTED"
+        ]
+      }
+    },
+    {
+      "check": "S3 Public Access Block",
+      "control": "ECC 2-7-2",
+      "status": "FAIL",
+      "details": "Account public access block is missing"
+    },
+    {
+      "check": "Multi-Region CloudTrail",
+      "control": "CCC 2-11-T-1-1",
+      "status": "FAIL",
+      "details": "No active multi-region trail found"
+    }
+  ]
+}
