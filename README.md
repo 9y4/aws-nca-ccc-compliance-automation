@@ -2,6 +2,8 @@
 
 **Developed by Eng Salah**
 
+[![Security Scanner CI](https://github.com/9y4/aws-nca-ccc-compliance-automation/actions/workflows/ci.yml/badge.svg)](https://github.com/9y4/aws-nca-ccc-compliance-automation/actions/workflows/ci.yml)
+
 ![Python](https://img.shields.io/badge/Python-3.14-blue)
 ![AWS](https://img.shields.io/badge/AWS-Cloud_Security-FF9900)
 ![NCA](https://img.shields.io/badge/Saudi_NCA-CCC%20%7C%20ECC%20%7C%20NCS-006C35)
@@ -326,8 +328,7 @@ Python compilation, dependency validation, and automated tests.
 
 [CI Workflow](.github/workflows/ci.yml)
 
-The workflow is configured but remote execution must be
-verified after publication.
+The workflow has been successfully validated on GitHub Actions.
 
 ## Repository Structure
 
