@@ -81,10 +81,5 @@ Configure an authorized AWS profile using the supplied IAM policy.
 - NCA CCC-1:2020
 - https://nca.gov.sa/
 
-## Author
 
-**Eng Salah**
 
-Network Engineering | Cloud Security | Cybersecurity
-
-Saudi Arabia 🇸🇦
